@@ -1,0 +1,54 @@
+# Build directories
+build/
+
+# Compiled binaries and libraries
+bin/
+lib/
+
+# Runtime outputs
+output/
+
+# TensorRT / CUDA temporary files
+*.engine
+*.trt
+*.plan
+*.cu
+*.cubin
+*.ptx
+*.fatbin
+
+# Object and intermediate files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.class
+*.ilk
+*.pdb
+*.d
+*.o.d
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

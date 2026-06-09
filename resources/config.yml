@@ -1,0 +1,8 @@
+absolute_depth:
+  engine_path: ../resources/depth_anything_v2_vitb.engine
+  scaling_factor: 1650.0
+  depth_offset: 10.0
+  min_valid_depth: 5.0
+  input_dir: /data/claude/OpenLane_old/images/training
+  relative_depth_dir: /data/claude/OpenLane_old/images/depth_relative
+  absolute_depth_dir: /data/claude/OpenLane_old/images/depth_absolute
