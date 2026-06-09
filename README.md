@@ -87,7 +87,7 @@ ls -lh ../lib/
 
 ## Prepare Model Files
 
-Place the following files in the `resources/` directory:
+Place the following files in the `resources/` directory [googlerdrive](https://drive.google.com/drive/folders/1KEDqw9Nz_Bxycj2cmYBz1NDKQS-s-mEE?usp=drive_link):
 
 - `depth_anything_v2_vits.engine` — TensorRT engine file (small model)
 - `depth_anything_v2_vitb.engine` — TensorRT engine file (base model, optional)
